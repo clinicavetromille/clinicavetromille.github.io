@@ -1,1 +1,115 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Multidisciplinar Vetromille</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { color: #334155; line-height: 1.6; background-color: #f8fafc; }
+    
+    /* Cabeçalho em Azul Turquesa */
+    header { background: #00a8b5; color: white; padding: 1.8rem 2rem; text-align: center; }
+    header h1 { font-size: 2rem; margin-bottom: 0.3rem; letter-spacing: 0.5px; }
+    header p { font-size: 1.05rem; opacity: 0.95; }
+
+    /* Destaque Principal em Verde Claro suave */
+    .hero { background: #e6f7ed; padding: 3.5rem 1.5rem; text-align: center; border-bottom: 3px solid #9be3b9; }
+    .badge-particular { display: inline-block; background: #fce7f3; color: #be185d; padding: 0.35rem 1rem; border-radius: 20px; font-size: 0.9rem; font-weight: bold; margin-bottom: 1rem; border: 1px solid #f9a8d4; }
+    .hero h2 { color: #007a85; font-size: 2rem; margin-bottom: 1rem; }
+    .hero p { max-width: 650px; margin: 0 auto 1.8rem; font-size: 1.1rem; color: #1e3a3a; }
+
+    /* Botão de Ação em Rosa */
+    .btn-whatsapp { display: inline-block; background: #e85d88; color: white; padding: 0.95rem 2rem; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 1.1rem; transition: background 0.3s, transform 0.2s; box-shadow: 0 4px 10px rgba(232, 93, 136, 0.3); }
+    .btn-whatsapp:hover { background: #d64572; transform: translateY(-2px); }
+
+    /* Seções e Grid */
+    .container { max-width: 1050px; margin: 0 auto; padding: 3.5rem 1.5rem; }
+    .section-title { text-align: center; color: #008b96; margin-bottom: 2.2rem; font-size: 1.7rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+
+    /* Cartões de Especialidades alternando as cores da marca */
+    .card { background: white; padding: 1.6rem; border-radius: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.05); border-top: 5px solid #00a8b5; transition: transform 0.2s; }
+    .card:hover { transform: translateY(-3px); }
+    .card.verde { border-top-color: #6ee7b7; }
+    .card.rosa { border-top-color: #f472b6; }
+    .card h3 { color: #007a85; margin-bottom: 0.6rem; font-size: 1.2rem; }
+    .card p { font-size: 0.95rem; color: #475569; }
+
+    /* Bloco de Informações */
+    .info-box { background: white; padding: 2.2rem; border-radius: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.05); text-align: center; border-left: 6px solid #6ee7b7; border-right: 6px solid #f472b6; }
+    .info-box p { margin-bottom: 0.6rem; font-size: 1.05rem; }
+    .destaque-atendimento { margin-top: 1rem; color: #be185d; font-weight: bold; }
+
+    /* Rodapé */
+    footer { background: #007a85; color: #e0f2fe; text-align: center; padding: 1.5rem; margin-top: 2rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Clínica Multidisciplinar Vetromille</h1>
+    <p>Acolhimento, desenvolvimento e cuidado integrado para você e sua família</p>
+  </header>
+
+  <section class="hero">
+    <span class="badge-particular">Atendimento Particular</span>
+    <h2>Cuidado Humanizado e Especializado</h2>
+    <p>Na Clínica Vetromille, reunimos profissionais dedicados em diversas áreas da saúde e do desenvolvimento humano para oferecer um acompanhamento completo e individualizado.</p>
+    <!-- Substitua 5521999999999 pelo número oficial da clínica com DDD -->
+    <a href="https://wa.me." class="btn-whatsapp" target="_blank">
+      Agendar Consulta pelo WhatsApp
+    </a>
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">Nossas Especialidades</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Psicologia</h3>
+        <p>Acompanhamento emocional e comportamental individualizado para crianças, adolescentes e adultos.</p>
+      </div>
+      <div class="card verde">
+        <h3>Fisioterapia</h3>
+        <p>Reabilitação física, alívio de dores, prevenção de lesões e recuperação funcional dos movimentos.</p>
+      </div>
+      <div class="card rosa">
+        <h3>Psicomotricidade</h3>
+        <p>Integração das funções motoras, cognitivas e emocionais para estimular o desenvolvimento global.</p>
+      </div>
+      <div class="card">
+        <h3>Psicopedagogia</h3>
+        <p>Avaliação e intervenção focadas nos processos de aprendizagem e superação de dificuldades escolares.</p>
+      </div>
+      <div class="card verde">
+        <h3>Fonoaudiologia</h3>
+        <p>Cuidado com a comunicação humana, fala, linguagem, voz, audição e motricidade orofacial.</p>
+      </div>
+      <div class="card rosa">
+        <h3>Acupuntura</h3>
+        <p>Terapia integrativa para equilíbrio energético, controle de dores, redução de estresse e bem-estar.</p>
+      </div>
+      <div class="card">
+        <h3>Terapia Ocupacional</h3>
+        <p>Promoção da autonomia, adaptação e qualidade de vida nas atividades do dia a dia.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">Onde Estamos e Atendimento</h2>
+    <div class="info-box">
+      <p><strong>Endereço:</strong> [Rua Praça Saiqui,40 sala 406- Bairro Vila Valqueire, Rio de Janeiro - RJ]</p>
+      <p><strong>Horário de Funcionamento:</strong> Segunda a Sexta, das 08h às 20h</p>
+      <p><strong>Telefone / WhatsApp:</strong> [(21) 985152733 / 973951211]</p>
+      <p class="destaque-atendimento">Modalidade: Atendimentos exclusivamente particulares.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Clínica Multidisciplinar Vetromille - Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
