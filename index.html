@@ -9,30 +9,39 @@
     html { scroll-behavior: smooth; }
     body { color: #334155; line-height: 1.6; background-color: #f8fafc; }
 
+    /* Menu Superior */
     nav { background: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
     .logo { font-size: 1.3rem; font-weight: 700; color: #008b96; }
     .logo span { color: #e85d88; }
     .nav-links a { text-decoration: none; color: #475569; margin-left: 1.5rem; font-weight: 500; font-size: 0.95rem; transition: color 0.2s; }
     .nav-links a:hover { color: #00a8b5; }
 
+    /* Banner Principal (Hero) */
     .hero { background: linear-gradient(135deg, #00a8b5 0%, #007a85 100%); color: white; padding: 4.5rem 1.5rem; text-align: center; }
     .badge-particular { display: inline-block; background: #fce7f3; color: #be185d; padding: 0.4rem 1.1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 700; margin-bottom: 1.2rem; letter-spacing: 0.5px; text-transform: uppercase; }
     .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; line-height: 1.2; }
     .hero p { max-width: 680px; margin: 0 auto 2rem; font-size: 1.15rem; color: #e0f2fe; }
 
-    .btn-whatsapp { display: inline-flex; align-items: center; gap: 10px; background: #e85d88; color: white; padding: 1rem 2.2rem; text-decoration: none; border-radius: 50px; font-weight: 700; font-size: 1.1rem; transition: all 0.3s; box-shadow: 0 6px 20px rgba(232, 93, 136, 0.4); cursor: pointer; }
-    .btn-whatsapp:hover { background: #d64572; transform: translateY(-3px); box-shadow: 0 8px 25px rgba(232, 93, 136, 0.5); }
+    /* Botões Principais */
+    .botoes-hero { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+    .btn-whatsapp { display: inline-flex; align-items: center; gap: 8px; background: #e85d88; color: white; padding: 0.95rem 1.9rem; text-decoration: none; border-radius: 50px; font-weight: 700; font-size: 1.05rem; transition: all 0.3s; box-shadow: 0 6px 20px rgba(232, 93, 136, 0.4); }
+    .btn-whatsapp:hover { background: #d64572; transform: translateY(-3px); }
+    .btn-secundario { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.16); border: 2px solid white; color: white; padding: 0.9rem 1.7rem; text-decoration: none; border-radius: 50px; font-weight: 700; font-size: 1rem; transition: all 0.3s; }
+    .btn-secundario:hover { background: white; color: #007a85; transform: translateY(-3px); }
 
+    /* Seções Gerais */
     .container { max-width: 1100px; margin: 0 auto; padding: 4rem 1.5rem; }
     .section-header { text-align: center; margin-bottom: 3rem; }
     .section-header h2 { color: #007a85; font-size: 2rem; margin-bottom: 0.5rem; }
     .section-header p { color: #64748b; max-width: 600px; margin: 0 auto; }
 
+    /* Sobre a Clínica */
     .sobre-box { background: #e6f7ed; border-radius: 16px; padding: 2.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: center; border: 1px solid #bbf7d0; }
     .sobre-texto h3 { color: #007a85; font-size: 1.5rem; margin-bottom: 1rem; }
     .sobre-destaques { display: grid; gap: 1rem; }
     .destaque-item { background: white; padding: 1rem 1.2rem; border-radius: 10px; border-left: 4px solid #00a8b5; font-weight: 500; color: #1e293b; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
 
+    /* Grid de Especialidades */
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
     .card { background: white; padding: 2rem 1.6rem; border-radius: 14px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 5px solid #00a8b5; transition: all 0.3s; }
     .card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.08); }
@@ -42,17 +51,32 @@
     .card h3 { color: #007a85; margin-bottom: 0.6rem; font-size: 1.25rem; }
     .card p { font-size: 0.95rem; color: #475569; }
 
+    /* Galeria de Fotos */
+    .galeria-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+    .foto-card { background: white; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.06); border-bottom: 4px solid #00a8b5; }
+    .foto-placeholder { height: 220px; background: linear-gradient(135deg, #e0f2fe 0%, #e6f7ed 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; color: #007a85; text-align: center; padding: 1.5rem; }
+    .foto-placeholder span { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    .foto-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+    .foto-legenda { padding: 1.2rem; }
+    .foto-legenda h4 { color: #007a85; margin-bottom: 0.3rem; }
+    .foto-legenda p { font-size: 0.9rem; color: #64748b; }
+
+    /* Localização e Contato */
     .contato-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; align-items: stretch; }
     .info-card { background: white; padding: 2.2rem; border-radius: 14px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 6px solid #34d399; display: flex; flex-direction: column; justify-content: space-between; }
     .info-card h3 { color: #007a85; margin-bottom: 1.2rem; font-size: 1.3rem; }
     .info-card p { margin-bottom: 0.9rem; font-size: 1.05rem; }
     .aviso-particular { background: #fce7f3; color: #be185d; padding: 1rem; border-radius: 8px; margin-top: 1.2rem; font-weight: 600; text-align: center; }
-    .mapa-card { background: white; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05); min-height: 280px; }
-    .mapa-card iframe { width: 100%; height: 100%; min-height: 280px; border: 0; }
+    .mapa-card { background: white; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05); min-height: 300px; display: flex; flex-direction: column; }
+    .mapa-card iframe { width: 100%; height: 100%; min-height: 260px; border: 0; flex: 1; }
+    .btn-rotas { display: block; text-align: center; background: #00a8b5; color: white; padding: 0.85rem; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    .btn-rotas:hover { background: #008b96; }
 
-    .whatsapp-float { position: fixed; bottom: 25px; right: 25px; background: #25d366; color: white; padding: 14px 22px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 1rem; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.45); z-index: 999; display: flex; align-items: center; gap: 8px; transition: transform 0.2s; cursor: pointer; }
+    /* Botão Flutuante do WhatsApp */
+    .whatsapp-float { position: fixed; bottom: 25px; right: 25px; background: #25d366; color: white; padding: 14px 22px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 1rem; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.45); z-index: 999; display: flex; align-items: center; gap: 8px; transition: transform 0.2s; }
     .whatsapp-float:hover { transform: scale(1.05); background: #20ba5a; }
 
+    /* Rodapé */
     footer { background: #0f172a; color: #cbd5e1; text-align: center; padding: 2rem 1rem; margin-top: 2rem; font-size: 0.9rem; }
 
     @media (max-width: 600px) {
@@ -68,7 +92,8 @@
     <div class="nav-links">
       <a href="#sobre">A Clínica</a>
       <a href="#especialidades">Especialidades</a>
-      <a href="#contato">Localização e Contato</a>
+      <a href="#espaco">Espaço & Equipe</a>
+      <a href="#contato">Localização</a>
     </div>
   </nav>
 
@@ -76,19 +101,23 @@
     <span class="badge-particular">Atendimento Particular</span>
     <h1>Clínica Multidisciplinar Vetromille</h1>
     <p>Cuidado integrado, acolhimento humanizado e profissionais especializados para acompanhar cada fase do desenvolvimento e da saúde da sua família em Vila Valqueire.</p>
-    <a href="#" class="btn-whatsapp link-zap">Agendar Consulta pelo WhatsApp</a>
+    <div class="botoes-hero">
+      <a href="#" class="btn-whatsapp link-zap">💬 Agendar pelo WhatsApp</a>
+      <a href="#" class="btn-secundario link-doctoralia">📅 Perfil no Doctoralia</a>
+      <a href="#" class="btn-secundario link-insta">📸 @vetromille.terapias</a>
+    </div>
   </section>
 
   <section id="sobre" class="container">
     <div class="sobre-box">
       <div class="sobre-texto">
         <h3>Por que escolher a Clínica Vetromille?</h3>
-        <p>Acreditamos que a saúde deve ser cuidada de forma completa. Nossa equipe multidisciplinar trabalha de maneira integrada para oferecer acompanhamento preciso e personalizado em um ambiente acolhedor.</p>
+        <p>Nascida do propósito de unir conhecimento técnico, escuta genuína e cuidado humano em um só lugar, nossa equipe multidisciplinar trabalha de forma integrada para oferecer acompanhamento personalizado para crianças, jovens, adultos e idosos.</p>
       </div>
       <div class="sobre-destaques">
-        <div class="destaque-item">✓ Atendimento individualizado e acolhedor</div>
-        <div class="destaque-item">✓ Equipe integrada em 7 áreas da saúde</div>
-        <div class="destaque-item">✓ Localização de fácil acesso na Praça Saiqui</div>
+        <div class="destaque-item">✓ Atendimento individualizado e humanizado</div>
+        <div class="destaque-item">✓ Equipe integrada em 7 especialidades</div>
+        <div class="destaque-item">✓ Avaliação 5.0 ⭐ no Doctoralia</div>
       </div>
     </div>
   </section>
@@ -129,54 +158,3 @@
         <h3>Acupuntura</h3>
         <p>Terapia integrativa para equilíbrio energético, controle de dores, redução de estresse e bem-estar.</p>
       </div>
-      <div class="card">
-        <span class="card-icon">🧩</span>
-        <h3>Terapia Ocupacional</h3>
-        <p>Promoção da autonomia, adaptação e qualidade de vida nas atividades do dia a dia.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="contato" class="container">
-    <div class="section-header">
-      <h2>Onde Estamos e Contato</h2>
-      <p>Entre em contato pelo WhatsApp para verificar horários disponíveis</p>
-    </div>
-    <div class="contato-grid">
-      <div class="info-card">
-        <div>
-          <h3>Informações de Atendimento</h3>
-          <p><strong>📍 Endereço:</strong> Rua Praça Saiqui, 40 - Sala 406<br>Vila Valqueire, Rio de Janeiro - RJ</p>
-          <p><strong>🕒 Horário:</strong> Segunda a Sexta, das 08h às 19h</p>
-          <p><strong>📱 WhatsApp:</strong> <a href="#" class="link-zap" style="color: #008b96; font-weight: bold; text-decoration: none;">(21) 98515-2733</a></p>
-        </div>
-        <div class="aviso-particular">
-          Atendimentos exclusivamente particulares
-        </div>
-      </div>
-
-      <div class="mapa-card">
-        <iframe id="mapa-clinica" loading="lazy"></iframe>
-      </div>
-    </div>
-  </section>
-
-  <a href="#" class="whatsapp-float link-zap">💬 Fale no WhatsApp</a>
-
-  <footer>
-    <p>&copy; 2026 Clínica Multidisciplinar Vetromille - Praça Saiqui, 40, Sala 406 - Vila Valqueire, RJ.</p>
-  </footer>
-
-  <script>
-    var tel = "5521985152733";
-    var msg = encodeURIComponent("Olá! Gostaria de agendar uma consulta na Clínica Vetromille.");
-    var zapUrl = "https://whatsapp.com" + tel + "&text=" + msg;
-
-    var botoes = document.querySelectorAll(".link-zap");
-    for (var i = 0; i < botoes.length; i++) {
-      botoes[i].setAttribute("href", zapUrl);
-      botoes[i].setAttribute("target", "_blank");
-      botoes[i].setAttribute("rel", "noopener");
-    }
-
-    var local = encodeURIComponent("Praca Saiqui, 40, Vila Valqueire, Rio de Janeiro, RJ");
