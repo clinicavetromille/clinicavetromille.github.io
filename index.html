@@ -12,20 +12,17 @@
     .logo { font-size: 1.3rem; font-weight: 700; color: #008b96; }
     .logo span { color: #e85d88; }
     .nav-links a { text-decoration: none; color: #475569; margin-left: 1.5rem; font-weight: 500; font-size: .95rem; }
-    .nav-links a:hover { color: #00a8b5; }
     .hero { background: linear-gradient(135deg, #00a8b5, #007a85); color: #fff; padding: 4rem 1.5rem; text-align: center; }
     .badge { display: inline-block; background: #fce7f3; color: #be185d; padding: .4rem 1.1rem; border-radius: 50px; font-size: .85rem; font-weight: 700; margin-bottom: 1rem; text-transform: uppercase; }
-    .hero h1 { font-size: 2.4rem; margin-bottom: 1rem; }
+    .hero h1 { font-size: 2.3rem; margin-bottom: 1rem; }
     .hero p { max-width: 680px; margin: 0 auto 2rem; font-size: 1.1rem; color: #e0f2fe; }
     .botoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
     .btn-zap { background: #e85d88; color: #fff; padding: .95rem 1.9rem; text-decoration: none; border-radius: 50px; font-weight: 700; box-shadow: 0 6px 20px rgba(232,93,136,.4); }
-    .btn-zap:hover { background: #d64572; }
     .btn-sec { background: rgba(255,255,255,.16); border: 2px solid #fff; color: #fff; padding: .9rem 1.7rem; text-decoration: none; border-radius: 50px; font-weight: 700; }
     .btn-sec:hover { background: #fff; color: #007a85; }
     .container { max-width: 1100px; margin: 0 auto; padding: 3.5rem 1.5rem; }
     .titulo { text-align: center; margin-bottom: 2.5rem; }
     .titulo h2 { color: #007a85; font-size: 2rem; margin-bottom: .4rem; }
-    .titulo p { color: #64748b; }
     .sobre { background: #e6f7ed; border-radius: 16px; padding: 2.2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: center; border: 1px solid #bbf7d0; }
     .sobre h3 { color: #007a85; font-size: 1.4rem; margin-bottom: .8rem; }
     .item { background: #fff; padding: .9rem 1.2rem; border-radius: 10px; border-left: 4px solid #00a8b5; font-weight: 500; margin-bottom: .8rem; }
@@ -35,9 +32,8 @@
     .card.r { border-top-color: #f472b6; }
     .card span { font-size: 2rem; display: block; margin-bottom: .5rem; }
     .card h3 { color: #007a85; margin-bottom: .4rem; }
-    .card p { font-size: .95rem; color: #475569; }
     .foto-box { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,.06); border-bottom: 4px solid #00a8b5; }
-    .foto-ph { height: 190px; background: linear-gradient(135deg, #e0f2fe, #e6f7ed); display: flex; flex-direction: column; align-items: center; justify-content: center; color: #007a85; text-align: center; padding: 1rem; }
+    .foto-ph { height: 180px; background: linear-gradient(135deg, #e0f2fe, #e6f7ed); display: flex; flex-direction: column; align-items: center; justify-content: center; color: #007a85; text-align: center; padding: 1rem; }
     .foto-ph span { font-size: 2.4rem; }
     .foto-txt { padding: 1.2rem; }
     .foto-txt h4 { color: #007a85; margin-bottom: .3rem; }
@@ -65,24 +61,19 @@
       <a href="#contato">Localização</a>
     </div>
   </nav>
-
   <section class="hero">
     <span class="badge">Atendimento Particular</span>
     <h1>Clínica Multidisciplinar Vetromille</h1>
     <p>Cuidado integrado, acolhimento humanizado e profissionais especializados para acompanhar cada fase do desenvolvimento e da saúde da sua família em Vila Valqueire.</p>
     <div class="botoes">
-      <a href="#" class="btn-zap link-zap">💬 Agendar pelo WhatsApp</a>
-      <a href="#" class="btn-sec link-doc">📅 Perfil no Doctoralia</a>
-      <a href="#" class="btn-sec link-insta">📸 @vetromille.terapias</a>
+      <a href="#contato" class="btn-zap link-zap">💬 Agendar pelo WhatsApp</a>
+      <a href="#contato" class="btn-sec link-doc">📅 Perfil no Doctoralia</a>
+      <a href="#contato" class="btn-sec link-insta">📸 @vetromille.terapias</a>
     </div>
   </section>
-
   <section id="sobre" class="container">
     <div class="sobre">
-      <div>
-        <h3>Por que escolher a Clínica Vetromille?</h3>
-        <p>Unimos conhecimento técnico, escuta genuína e cuidado humano em um só lugar. Nossa equipe multidisciplinar trabalha de forma integrada para oferecer acompanhamento personalizado para crianças, jovens, adultos e idosos.</p>
-      </div>
+      <div><h3>Por que escolher a Clínica Vetromille?</h3><p>Unimos conhecimento técnico, escuta genuína e cuidado humano em um só lugar. Nossa equipe multidisciplinar trabalha de forma integrada para oferecer acompanhamento personalizado para crianças, jovens, adultos e idosos.</p></div>
       <div>
         <div class="item">✓ Atendimento individualizado e humanizado</div>
         <div class="item">✓ Equipe integrada em 7 especialidades</div>
@@ -90,7 +81,6 @@
       </div>
     </div>
   </section>
-
   <section id="especialidades" class="container">
     <div class="titulo"><h2>Nossas Especialidades</h2><p>Áreas de atendimento disponíveis na Clínica Vetromille</p></div>
     <div class="grid">
@@ -103,7 +93,6 @@
       <div class="card"><span>🧩</span><h3>Terapia Ocupacional</h3><p>Promoção da autonomia, adaptação e qualidade de vida nas atividades do dia a dia.</p></div>
     </div>
   </section>
-
   <section id="espaco" class="container">
     <div class="titulo"><h2>Nosso Espaço e Equipe</h2><p>Ambientes preparados para oferecer conforto, segurança e acolhimento</p></div>
     <div class="grid">
@@ -112,7 +101,6 @@
       <div class="foto-box"><div class="foto-ph"><span>👩‍⚕️</span><strong>Nossa Equipe</strong><small>Suba "equipe.jpg" no GitHub</small></div><div class="foto-txt"><h4>Profissionais Qualificados</h4><p>Especialistas dedicados ao cuidado integrado em Vila Valqueire.</p></div></div>
     </div>
   </section>
-
   <section id="contato" class="container">
     <div class="titulo"><h2>Onde Estamos e Contato</h2><p>Agende pelo WhatsApp ou acesse nosso perfil no Doctoralia</p></div>
     <div class="contato">
@@ -121,40 +109,10 @@
           <h3>Informações de Atendimento</h3>
           <p><strong>📍 Endereço:</strong> Rua Praça Saiqui, 40 - Sala 406<br>Vila Valqueire, Rio de Janeiro - RJ</p>
           <p><strong>🕒 Horário:</strong> Segunda a Sexta, das 08h às 19h</p>
-          <p><strong>📱 WhatsApp:</strong> <a href="#" class="link-zap" style="color:#008b96">(21) 98515-2733</a></p>
-          <p><strong>📸 Instagram:</strong> <a href="#" class="link-insta" style="color:#e85d88">@vetromille.terapias</a></p>
-          <p><strong>📅 Doctoralia:</strong> <a href="#" class="link-doc" style="color:#007a85">Clínica Multidisciplinar Vetromille</a></p>
+          <p><strong>📱 WhatsApp:</strong> <a href="#contato" class="link-zap" style="color:#008b96">(21) 98515-2733</a></p>
+          <p><strong>📸 Instagram:</strong> <a href="#contato" class="link-insta" style="color:#e85d88">@vetromille.terapias</a></p>
+          <p><strong>📅 Doctoralia:</strong> <a href="#contato" class="link-doc" style="color:#007a85">Clínica Multidisciplinar Vetromille</a></p>
         </div>
         <div class="aviso">Atendimentos exclusivamente particulares</div>
       </div>
       <div class="mapa">
-        <iframe id="mapa-clinica" loading="lazy"></iframe>
-        <a href="#" id="link-rotas" class="btn-rota">📍 Abrir localização no Google Maps</a>
-      </div>
-    </div>
-  </section>
-
-  <a href="#" class="zap-float link-zap">💬 Fale no WhatsApp</a>
-
-  <footer>
-    <p>&copy; 2026 Clínica Multidisciplinar Vetromille - Praça Saiqui, 40, Sala 406 - Vila Valqueire, RJ.</p>
-  </footer>
-
-  <script>
-    function ativar(seletor, url) {
-      document.querySelectorAll(seletor).forEach(function(el) {
-        el.href = url;
-        el.target = "_blank";
-        el.rel = "noopener noreferrer";
-      });
-    }
-    var msg = encodeURIComponent("Olá! Vim pelo site e gostaria de agendar uma consulta na Clínica Vetromille.");
-    ativar(".link-zap", "https://api.whatsapp" + ".com/send?phone=5521985152733&text=" + msg);
-    ativar(".link-insta", "https://www.instagram" + ".com/vetromille.terapias/");
-    ativar(".link-doc", "https://www.doctoralia" + ".com.br/clinicas/clinica-multidisciplinar-vetromille-2");
-    var loc = encodeURIComponent("Praca Saiqui, 40, Vila Valqueire, Rio de Janeiro, RJ");
-    document.getElementById("mapa-clinica").src = "https://maps.google" + ".com/maps?q=" + loc + "&t=&z=16&ie=UTF8&iwloc=&output=embed";
-    ativar("#link-rotas", "https://www.google" + ".com/maps/search/?api=1&query=" + loc);
-  </script>
-</body>
-</html>
