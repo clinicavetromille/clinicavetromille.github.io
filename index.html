@@ -68,9 +68,11 @@
     <p>Cuidado integrado, acolhimento humanizado e profissionais especializados para acompanhar cada fase do desenvolvimento e da saúde da sua família em Vila Valqueire.</p>
     <div class="botoes">
          <div class="botoes">
-      <a href="https://wa.me." target="_blank" rel="noopener" class="btn-zap">💬 Agendar pelo WhatsApp</a>
-      <a href="https://doctoralia.com.br" target="_blank" rel="noopener" class="btn-sec">📅 Perfil no Doctoralia</a>
-      <a href="https://instagram.com" target="_blank" rel="noopener" class="btn-sec">📸 @vetromille.terapias</a>
+         <div class="botoes">
+      <a href="#contato" class="btn-zap link-zap">💬 Agendar pelo WhatsApp</a>
+      <a href="#contato" class="btn-sec link-doc">📅 Perfil no Doctoralia</a>
+      <a href="#contato" class="btn-sec link-insta">📸 @vetromille.terapias</a>
+    </div>
     </div>
     </div>
   </section>
@@ -104,7 +106,7 @@
       <div class="foto-box"><div class="foto-ph"><span>👩‍⚕️</span><strong>Nossa Equipe</strong><small>Suba "equipe.jpg" no GitHub</small></div><div class="foto-txt"><h4>Profissionais Qualificados</h4><p>Especialistas dedicados ao cuidado integrado em Vila Valqueire.</p></div></div>
     </div>
   </section>
-    <section id="contato" class="container">
+      <section id="contato" class="container">
     <div class="titulo"><h2>Onde Estamos e Contato</h2><p>Agende pelo WhatsApp ou acesse nosso perfil no Doctoralia</p></div>
     <div class="contato">
       <div class="info">
@@ -112,21 +114,33 @@
           <h3>Informações de Atendimento</h3>
           <p><strong>📍 Endereço:</strong> Rua Praça Saiqui, 40 - Sala 406<br>Vila Valqueire, Rio de Janeiro - RJ</p>
           <p><strong>🕒 Horário:</strong> Segunda a Sexta, das 08h às 19h</p>
-          <p><strong>📱 WhatsApp:</strong> <a href="https://wa.me" target="_blank" rel="noopener" style="color:#008b96">(21) 98515-2733</a></p>
-          <p><strong>📸 Instagram:</strong> <a href="https://instagram.com" target="_blank" rel="noopener" style="color:#e85d88">@vetromille.terapias</a></p>
-          <p><strong>📅 Doctoralia:</strong> <a href="https://doctoralia.com.br" target="_blank" rel="noopener" style="color:#007a85">Clínica Multidisciplinar Vetromille</a></p>
+          <p><strong>📱 WhatsApp:</strong> <a href="#contato" class="link-zap" style="color:#008b96">(21) 98515-2733</a></p>
+          <p><strong>📸 Instagram:</strong> <a href="#contato" class="link-insta" style="color:#e85d88">@vetromille.terapias</a></p>
+          <p><strong>📅 Doctoralia:</strong> <a href="#contato" class="link-doc" style="color:#007a85">Clínica Multidisciplinar Vetromille</a></p>
         </div>
         <div class="aviso">Atendimentos exclusivamente particulares</div>
       </div>
       <div class="mapa">
-        <iframe src="https://google.com" loading="lazy"></iframe>
-        <a href="https://google.com" target="_blank" rel="noopener" class="btn-rota">📍 Abrir localização no Google Maps</a>
+        <iframe id="mapa-clinica" loading="lazy"></iframe>
+        <a href="#contato" id="link-rotas" class="btn-rota">📍 Abrir localização no Google Maps</a>
       </div>
     </div>
   </section>
 
-  <a href="https://wa.me." target="_blank" rel="noopener" class="zap-float">💬 Fale no WhatsApp</a>
+  <a href="#contato" class="zap-float link-zap">💬 Fale no WhatsApp</a>
 
   <footer><p>&copy; 2026 Clínica Multidisciplinar Vetromille - Praça Saiqui, 40, Sala 406 - Vila Valqueire, RJ.</p></footer>
+
+  <script>
+    var s = "https" + ":" + "/" + "/", q = String.fromCharCode(63), e = String.fromCharCode(38);
+    function go(c, u) { document.querySelectorAll(c).forEach(function(a) { a.href = u; a.target = "_blank"; a.rel = "noopener"; }); }
+    var m = encodeURIComponent("Olá! Vim pelo site e gostaria de agendar uma consulta na Clínica Vetromille.");
+    go(".link-zap", s + "wa" + "." + "me/5521985152733" + q + "text=" + m);
+    go(".link-insta", s + "www" + "." + "instagram" + "." + "com/vetromille.terapias/");
+    go(".link-doc", s + "www" + "." + "doctoralia" + "." + "com.br/clinicas/clinica-multidisciplinar-vetromille-2");
+    var l = encodeURIComponent("Praca Saiqui, 40, Vila Valqueire, Rio de Janeiro, RJ");
+    document.getElementById("mapa-clinica").src = s + "maps" + "." + "google" + "." + "com/maps" + q + "q=" + l + e + "t=" + e + "z=16" + e + "ie=UTF8" + e + "iwloc=" + e + "output=embed";
+    go("#link-rotas", s + "www" + "." + "google" + "." + "com/maps/search/" + q + "api=1" + e + "query=" + l);
+  </script>
 </body>
 </html>
